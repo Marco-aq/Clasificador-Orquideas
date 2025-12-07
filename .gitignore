@@ -1,0 +1,26 @@
+# --- DATASET & LARGE FILES ---
+dataset_raw/
+*.zip
+*.rar
+*.tar.gz
+fastdup_workdir/
+output/
+models/
+*.tflite
+*.h5
+*.pt
+
+# --- PYTHON & JUPYTER ---
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# --- OS JUNK ---
+.DS_Store
+Thumbs.db
+
+# --- VS CODE ---
+.vscode/
