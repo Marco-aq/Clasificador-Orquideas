@@ -4,7 +4,7 @@
 # Informe de Ingeniería de Datos: Dataset Orquídeas v1.0
 
 **Fecha:** 06/12/2023  
-**Responsable:** [Tu Nombre/Equipo]  
+**Responsable:** Marco C. Q.  
 **Origen de Datos:** Kaggle (Mexwell - Orchid Flower Dataset)  
 **Objetivo:** Preparar un set de datos de imágenes estáticas para entrenamiento de modelos de clasificación y posterior despliegue en video móvil.
 
@@ -12,7 +12,7 @@
 El dataset original fue ingerido con la siguiente estructura y características preliminares:
 *   **Formato de entrada:** Imágenes RGB (`.jpg`, `.jpeg`).
 *   **Estructura de directorios:** Agrupación por carpetas de clase (`train/n0000`, `train/n0001`...).
-*   **Volumen estimado:** ~3,500 imágenes distribuidas en 52 clases.
+*   **Volumen estimado:** 739 imágenes distribuidas en 52 clases.
 *   **Problemas detectados en origen:**
     *   Presencia de artefactos de sistema de archivos (`__MACOSX`, `.DS_Store`).
     *   Nomenclatura de archivos inconsistente y caracteres no-ASCII.
@@ -21,13 +21,12 @@ El dataset original fue ingerido con la siguiente estructura y características 
 ## 2. Entorno de Reproducibilidad
 Para replicar el proceso de limpieza y auditoría, se requiere el siguiente stack tecnológico:
 
-*   **Python Version:** 3.9+
+*   **Python Version:** 3.13.2
 *   **Dependencias:**
     ```txt
-    pandas>=1.3.0
-    Pillow>=9.0.0
-    tqdm>=4.60.0
-    fastdup>=0.1  (Opcional para deduplicación avanzada)
+    pandas>=2.3.3
+    Pillow>=12.0.0
+    tqdm>=4.67.1
     opencv-python (Para cv2)
     ```
 *   **Script de ejecución:** `audit_dataset.ipynb`
